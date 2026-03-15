@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Trained models (large .zip files)
+models/
+
+# Tensorboard logs
+logs/
+
+# macOS
+.DS_Store
+
+# Virtual environments
+venv/
+.venv/
